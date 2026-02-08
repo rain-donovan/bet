@@ -1,0 +1,2 @@
+# bet
+Bet on anything
