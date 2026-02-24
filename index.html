@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Vault | Samuel Adams</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">STUDY / VAULT</div>
+      <nav>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#subjects">Subjects</a>
+        <a href="#schedule">Schedule</a>
+      </nav>
+      <button class="btn ghost">Add Resource</button>
+    </header>
+
+    <main class="layout">
+      <section class="hero-card" id="dashboard">
+        <div class="hero-content">
+          <img
+            class="avatar"
+            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=256&q=80"
+            alt="Samuel Adams"
+          />
+          <div class="identity">
+            <p class="eyebrow">PERSONAL KNOWLEDGE SYSTEM</p>
+            <h1>Samuel Adams Study Hub</h1>
+            <p class="role">All notes, decks, docs, and revision tasks in one place.</p>
+            <p class="meta">Dark Mode Workspace · Updated Daily</p>
+          </div>
+          <button class="btn">Start Review</button>
+        </div>
+        <div class="stats">
+          <article>
+            <h2>146</h2>
+            <p>Total resources</p>
+          </article>
+          <article>
+            <h2>9</h2>
+            <p>Active subjects</p>
+          </article>
+          <article>
+            <h2>23</h2>
+            <p>Due this week</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-grid">
+        <aside class="card" id="subjects">
+          <h3>Subject Library</h3>
+          <ul class="list">
+            <li><span>Machine Learning</span><em>28 files</em></li>
+            <li><span>System Design</span><em>22 files</em></li>
+            <li><span>Databases</span><em>19 files</em></li>
+            <li><span>Distributed Systems</span><em>16 files</em></li>
+            <li><span>Behavioral Prep</span><em>14 files</em></li>
+          </ul>
+        </aside>
+
+        <section class="card" id="schedule">
+          <div class="section-head">
+            <h3>Study Queue</h3>
+            <a href="#">Open full planner</a>
+          </div>
+          <div class="queue">
+            <article class="item">
+              <h4>Revise Gradient Descent Notes</h4>
+              <p>Math · Priority High · 45 min</p>
+            </article>
+            <article class="item">
+              <h4>Flashcards: SQL Indexing</h4>
+              <p>Databases · Priority Medium · 20 min</p>
+            </article>
+            <article class="item">
+              <h4>Mock Interview: Caching Strategy</h4>
+              <p>System Design · Priority High · 60 min</p>
+            </article>
+            <article class="item">
+              <h4>Review Behavioral Stories</h4>
+              <p>Career · Priority Low · 30 min</p>
+            </article>
+          </div>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
